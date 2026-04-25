@@ -1,0 +1,33 @@
+{
+  "name": "@food/db",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.js",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "db:generate": "set -a; . ../../.env; set +a; prisma generate",
+    "db:migrate": "set -a; . ../../.env; set +a; prisma migrate dev",
+    "db:studio": "set -a; . ../../.env; set +a; prisma studio",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.1.0"
+  },
+  "devDependencies": {
+    "@food/config": "workspace:*",
+    "prisma": "^6.1.0",
+    "typescript": "^5.7.2"
+  },
+  "prisma": {
+    "schema": "prisma/schema.prisma"
+  }
+}

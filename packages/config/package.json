@@ -1,0 +1,29 @@
+{
+  "name": "@food/config",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./dist/env.js",
+  "types": "./dist/env.d.ts",
+  "exports": {
+    "./env": {
+      "types": "./dist/env.d.ts",
+      "require": "./dist/env.js",
+      "import": "./dist/env.js"
+    },
+    "./tsconfig/base": "./tsconfig/base.json",
+    "./tsconfig/next": "./tsconfig/next.json",
+    "./tsconfig/react-native": "./tsconfig/react-native.json"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}

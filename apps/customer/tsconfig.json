@@ -1,0 +1,4 @@
+{
+  "extends": "@food/config/tsconfig/react-native",
+  "include": ["**/*.ts", "**/*.tsx"]
+}
